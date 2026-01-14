@@ -1,0 +1,25 @@
+.container {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 16px;
+    max-width: 400px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.message {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.timestamp {
+    font-size: 0.9rem;
+    color: #888;
+}
