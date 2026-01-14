@@ -16,7 +16,12 @@ i18n
         translation: {
           text: "You have $t(unread_message, {\"count\": {{unread_message}} })",
           unread_message_one: "{{count}} unread message",
-          unread_message_other: "{{count}} unread messages"
+          unread_message_other: "{{count}} unread messages",
+
+          messages: "Messages",
+
+          show_messages: "Show messages",
+          hide_messages: "Hide messages",
         }
       },
       ru: {
@@ -24,7 +29,12 @@ i18n
           text: "У вас $t(unread_message, {\"count\": {{unread_message}}  })",
           unread_message_one: "{{count}} непрочитанное сообщение",
           unread_message_few: "{{count}} непрочитанных сообщения",
-          unread_message_many: "{{count}} непрочитанных сообщений"
+          unread_message_many: "{{count}} непрочитанных сообщений",
+
+          messages: "Сообщения",
+
+          show_messages: "Показать сообщения",
+          hide_messages: "Скрыть сообщения",
         }
       }
     }
