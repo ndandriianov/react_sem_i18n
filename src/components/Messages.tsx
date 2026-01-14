@@ -1,12 +1,18 @@
 import {useTranslation} from "react-i18next";
+import formatDate from "../helpers/formatDate.ts";
 
-function Messages() {
+interface Props {
+  messages: number;
+  timestamp: Date;
+}
+
+function Messages({messages, timestamp}: Props) {
   const {t, i18n} = useTranslation();
 
   return (
     <div>
       <h1>Messages</h1>
-      <>{t('text', {unread_message: 1})}</>
+      <>{t('text', {unread_message: messages})}</>
       {
         i18n.language == "ru"
         ||
@@ -17,6 +23,8 @@ function Messages() {
         ||
         <button onClick={() => i18n.changeLanguage("en")}>English</button>
       }
+
+      <>{formatDate(timestamp)}</>
     </div>
   );
 }
